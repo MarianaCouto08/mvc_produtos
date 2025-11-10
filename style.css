@@ -1,0 +1,142 @@
+/* ======== Estilo geral ======== */
+body {
+    background: #fff0f5;
+    font-family: "Poppins", Arial, sans-serif;
+    color: #333;
+}
+
+/* ======== Cabeçalhos ======== */
+h1, h2, h3 {
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    color: #d63384;
+}
+
+/* ======== Cartões ======== */
+.card {
+    border: none;
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 4px 12px rgba(255, 182, 193, 0.4);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(255, 182, 193, 0.5);
+}
+
+/* ======== Botões ======== */
+.btn {
+    border-radius: 8px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+/* Botão rosa principal */
+.btn-rosa {
+    background-color: #e75480;
+    color: white;
+    border: none;
+}
+
+.btn-rosa:hover {
+    background-color: #d63384;
+    transform: scale(1.05);
+}
+
+/* Botão voltar */
+.btn-voltar {
+    background-color: #f8cdda;
+    color: #333;
+    border: none;
+}
+
+.btn-voltar:hover {
+    background-color: #f5a9c4;
+    transform: scale(1.05);
+}
+
+/* Botão editar */
+.btn-editar {
+    background-color: #f06292;
+    color: white;
+    border: none;
+}
+
+.btn-editar:hover {
+    background-color: #ec407a;
+}
+
+/* Botão excluir */
+.btn-excluir {
+    background-color: #f48fb1;
+    color: white;
+    border: none;
+}
+
+.btn-excluir:hover {
+    background-color: #e57399;
+}
+
+/* ======== Tabelas ======== */
+.table {
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.table thead th {
+    background-color: #f8bbd0;
+    color: #333;
+    border: none;
+    text-align: center;
+}
+
+.table tbody tr:hover {
+    background-color: #fdecef;
+}
+
+.table td, .table th {
+    vertical-align: middle;
+    text-align: center;
+}
+
+/* ======== Inputs e formulários ======== */
+.form-control {
+    border-radius: 8px;
+    border: 1px solid #f8a5c2;
+    padding: 10px;
+    transition: border-color 0.2s;
+}
+
+.form-control:focus {
+    border-color: #d63384;
+    box-shadow: 0 0 4px rgba(214, 51, 132, 0.3);
+}
+
+/* ======== Links ======== */
+a {
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ======== Layout ======== */
+.container {
+    max-width: 800px;
+}
+
+.card-body {
+    padding: 2rem;
+}
+
+/* ======== Rodapé opcional ======== */
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 10px;
+    color: #777;
+    font-size: 14px;
+}
